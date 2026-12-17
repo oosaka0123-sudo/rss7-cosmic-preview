@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#03050d" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>RSS7 AI Works | 銀河を旅するAI×デジタル総合制作スタジオ — 3D Prototype</title>
+    <meta
+      name="description"
+      content="Claude・Gemini・OpenAIを案件に応じて使い分け、制作と相互レビューを実施。人が最終判断する大阪のAI×デジタル総合制作スタジオ「RSS7 AI Works」の3D銀河インタラクティブ試作ページ。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <noscript>
+      <style>.cosmic-fallback{opacity:1!important;visibility:visible!important}.reveal{opacity:1!important;transform:none!important}#fallback-notice{display:inline-flex!important}</style>
+    </noscript>
+    <script type="module" crossorigin src="./assets/index-DfmDQXZ0.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-vendor-DaenLZlN.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C7gVRMks.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">メインコンテンツへスキップ</a>
+
+    <!-- Fixed 3D Cosmic Universe & High-Craft Static SVG Fallback -->
+    <div id="cosmic-stage" class="cosmic-stage" aria-hidden="true">
+      <div id="webgl-mount" class="webgl-mount" aria-hidden="true"></div>
+
+      <div id="cosmic-fallback" class="cosmic-fallback" aria-hidden="true">
+        <svg
+          class="fallback-galaxy-svg"
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="xMidYMid slice"
+          xmlns="http://www.w3.org/2000/svg"
+          role="presentation"
+          focusable="false"
+        >
+          <defs>
+            <radialGradient id="fb-space-bg" cx="56%" cy="46%" r="72%">
+              <stop offset="0%" stop-color="#131c42" />
+              <stop offset="32%" stop-color="#0a1029" />
+              <stop offset="68%" stop-color="#050816" />
+              <stop offset="100%" stop-color="#03050d" />
+            </radialGradient>
+
+            <radialGradient id="fb-nebula-sapphire" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#6a93ff" stop-opacity="0.34" />
+              <stop offset="48%" stop-color="#3c56c8" stop-opacity="0.14" />
+              <stop offset="100%" stop-color="#03050d" stop-opacity="0" />
+            </radialGradient>
+
+            <radialGradient id="fb-nebula-violet" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#8374f0" stop-opacity="0.3" />
+              <stop offset="52%" stop-color="#4837a8" stop-opacity="0.12" />
+              <stop offset="100%" stop-color="#03050d" stop-opacity="0" />
+            </radialGradient>
+
+            <radialGradient id="fb-core-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+              <stop offset="14%" stop-color="#eef4ff" stop-opacity="0.92" />
+              <stop offset="34%" stop-color="#9cbdff" stop-opacity="0.56" />
+              <stop offset="62%" stop-color="#6b64e8" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#03050d" stop-opacity="0" />
+            </radialGradient>
+
+            <linearGradient id="fb-arm-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f4f7ff" stop-opacity="0.72" />
+              <stop offset="38%" stop-color="#7ea4ff" stop-opacity="0.44" />
+              <stop offset="76%" stop-color="#7c68ea" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#323b8a" stop-opacity="0" />
+            </linearGradient>
+
+            <linearGradient id="fb-arm-violet" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#e8f0ff" stop-opacity="0.65" />
+              <stop offset="42%" stop-color="#8d7ef7" stop-opacity="0.38" />
+              <stop offset="80%" stop-color="#5a7cff" stop-opacity="0.18" />
+              <stop offset="100%" stop-color="#222a66" stop-opacity="0" />
+            </linearGradient>
+
+            <linearGradient id="fb-anamorphic-flare" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#6a93ff" stop-opacity="0" />
+              <stop offset="34%" stop-color="#a5c4ff" stop-opacity="0.28" />
+              <stop offset="50%" stop-color="#ffffff" stop-opacity="0.72" />
+              <stop offset="66%" stop-color="#948aff" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#6a93ff" stop-opacity="0" />
+            </linearGradient>
+
+            <radialGradient id="fb-planet-surface" cx="68%" cy="32%" r="72%">
+              <stop offset="0%" stop-color="#c9ddff" />
+              <stop offset="28%" stop-color="#5e84e8" />
+              <stop offset="62%" stop-color="#23306d" />
+              <stop offset="88%" stop-color="#0b1029" />
+              <stop offset="100%" stop-color="#050712" />
+            </radialGradient>
+
+            <linearGradient id="fb-planet-ring" x1="0%" y1="50%" x2="100%" y2="50%">
+              <stop offset="0%" stop-color="#6a93ff" stop-opacity="0.08" />
+              <stop offset="22%" stop-color="#a7c4ff" stop-opacity="0.42" />
+              <stop offset="48%" stop-color="#f4f7ff" stop-opacity="0.62" />
+              <stop offset="76%" stop-color="#8b7ef4" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#5670d8" stop-opacity="0.06" />
+            </linearGradient>
+
+            <filter id="fb-blur-xl" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="34" />
+            </filter>
+            <filter id="fb-blur-md" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="12" />
+            </filter>
+            <filter id="fb-blur-sm" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="4" />
+            </filter>
+          </defs>
+
+          <!-- Deep Cosmic Backdrop -->
+          <rect width="1600" height="900" fill="url(#fb-space-bg)" />
+
+          <!-- Ambient Nebula Clouds -->
+          <ellipse cx="980" cy="390" rx="540" ry="270" fill="url(#fb-nebula-sapphire)" filter="url(#fb-blur-xl)" />
+          <ellipse cx="640" cy="520" rx="460" ry="240" fill="url(#fb-nebula-violet)" filter="url(#fb-blur-xl)" />
+          <ellipse cx="1220" cy="240" rx="280" ry="170" fill="url(#fb-nebula-violet)" filter="url(#fb-blur-xl)" />
+
+          <!-- Distant Deep-Space Starfield -->
+          <g fill="#e8f0ff" opacity="0.72">
+            <circle cx="96" cy="84" r="1.2" />
+            <circle cx="212" cy="146" r="0.9" />
+            <circle cx="318" cy="72" r="1.5" fill="#a8c7ff" />
+            <circle cx="445" cy="188" r="1" />
+            <circle cx="562" cy="96" r="1.3" fill="#c2b7ff" />
+            <circle cx="690" cy="128" r="0.9" />
+            <circle cx="812" cy="78" r="1.6" fill="#d9e7ff" />
+            <circle cx="1064" cy="94" r="1.2" />
+            <circle cx="1194" cy="132" r="1.4" fill="#a8c7ff" />
+            <circle cx="1340" cy="88" r="1.1" />
+            <circle cx="1478" cy="164" r="1.5" />
+            <circle cx="1526" cy="312" r="1" />
+            <circle cx="1420" cy="462" r="1.3" fill="#b4ccff" />
+            <circle cx="1508" cy="642" r="1.4" />
+            <circle cx="1364" cy="768" r="1.2" fill="#c6b8ff" />
+            <circle cx="1188" cy="816" r="1" />
+            <circle cx="942" cy="792" r="1.4" />
+            <circle cx="718" cy="834" r="1.1" fill="#a6c4ff" />
+            <circle cx="486" cy="780" r="1.2" />
+            <circle cx="192" cy="744" r="1.5" fill="#d5e4ff" />
+            <circle cx="118" cy="540" r="1.1" />
+            <circle cx="164" cy="348" r="1.3" fill="#b7aeff" />
+            <circle cx="342" cy="306" r="0.9" />
+            <circle cx="1396" cy="288" r="1.1" />
+          </g>
+
+          <!-- Tilted Multi-Arm Logarithmic Spiral Galaxy -->
+          <g transform="translate(910 420) rotate(-17) scale(1 0.44)">
+            <!-- Soft Diffuse Disk -->
+            <ellipse cx="0" cy="0" rx="590" ry="590" fill="url(#fb-nebula-sapphire)" filter="url(#fb-blur-xl)" />
+            <ellipse cx="0" cy="0" rx="410" ry="410" fill="url(#fb-nebula-violet)" filter="url(#fb-blur-md)" />
+
+            <!-- Primary Logarithmic Spiral Arms -->
+            <path
+              d="M 0,0 C 58,-34 148,-40 228,12 C 336,82 396,214 334,344 C 272,474 96,548 -98,512 C -264,482 -412,374 -494,226"
+              fill="none"
+              stroke="url(#fb-arm-blue)"
+              stroke-width="64"
+              stroke-linecap="round"
+              filter="url(#fb-blur-md)"
+            />
+            <path
+              d="M 0,0 C -58,34 -148,40 -228,-12 C -336,-82 -396,-214 -334,-344 C -272,-474 -96,-548 98,-512 C 264,-482 412,-374 494,-226"
+              fill="none"
+              stroke="url(#fb-arm-blue)"
+              stroke-width="62"
+              stroke-linecap="round"
+              filter="url(#fb-blur-md)"
+            />
+
+            <!-- Secondary Violet-Sapphire Arms -->
+            <path
+              d="M 0,0 C 32,68 18,162 -46,232 C -132,326 -284,368 -412,296 C -520,236 -582,88 -544,-72"
+              fill="none"
+              stroke="url(#fb-arm-violet)"
+              stroke-width="46"
+              stroke-linecap="round"
+              filter="url(#fb-blur-md)"
+            />
+            <path
+              d="M 0,0 C -32,-68 -18,-162 46,-232 C 132,-326 284,-368 412,-296 C 520,-236 582,-88 544,72"
+              fill="none"
+              stroke="url(#fb-arm-violet)"
+              stroke-width="46"
+              stroke-linecap="round"
+              filter="url(#fb-blur-md)"
+            />
+
+            <!-- Crisp Inner Starlight Filaments -->
+            <path
+              d="M 0,0 C 56,-28 140,-30 212,18 C 306,82 358,198 302,312 C 244,430 88,494 -88,464"
+              fill="none"
+              stroke="#dbe8ff"
+              stroke-opacity="0.34"
+              stroke-width="10"
+              stroke-linecap="round"
+              filter="url(#fb-blur-sm)"
+            />
+            <path
+              d="M 0,0 C -56,28 -140,30 -212,-18 C -306,-82 -358,-198 -302,-312 C -244,-430 -88,-494 88,-464"
+              fill="none"
+              stroke="#dbe8ff"
+              stroke-opacity="0.34"
+              stroke-width="10"
+              stroke-linecap="round"
+              filter="url(#fb-blur-sm)"
+            />
+
+            <!-- Luminous Star Clusters Along Arms -->
+            <g fill="#f4f7ff">
+              <circle cx="96" cy="-14" r="3.2" opacity="0.92" />
+              <circle cx="172" cy="18" r="2.6" fill="#a8c8ff" opacity="0.88" />
+              <circle cx="248" cy="86" r="3" opacity="0.86" />
+              <circle cx="318" cy="186" r="2.4" fill="#9f90ff" opacity="0.84" />
+              <circle cx="294" cy="310" r="3.4" fill="#c9ddff" opacity="0.82" />
+              <circle cx="176" cy="414" r="2.8" fill="#88aaff" opacity="0.78" />
+              <circle cx="16" cy="472" r="2.2" opacity="0.72" />
+              <circle cx="-158" cy="456" r="2.6" fill="#9c8dff" opacity="0.7" />
+              <circle cx="-96" cy="14" r="3.2" opacity="0.92" />
+              <circle cx="-172" cy="-18" r="2.6" fill="#a8c8ff" opacity="0.88" />
+              <circle cx="-248" cy="-86" r="3" opacity="0.86" />
+              <circle cx="-318" cy="-186" r="2.4" fill="#9f90ff" opacity="0.84" />
+              <circle cx="-294" cy="-310" r="3.4" fill="#c9ddff" opacity="0.82" />
+              <circle cx="-176" cy="-414" r="2.8" fill="#88aaff" opacity="0.78" />
+              <circle cx="-16" cy="-472" r="2.2" opacity="0.72" />
+              <circle cx="158" cy="-456" r="2.6" fill="#9c8dff" opacity="0.7" />
+              <circle cx="-48" cy="184" r="2.4" fill="#a8c8ff" opacity="0.8" />
+              <circle cx="-206" cy="296" r="2.8" fill="#c2b4ff" opacity="0.76" />
+              <circle cx="48" cy="-184" r="2.4" fill="#a8c8ff" opacity="0.8" />
+              <circle cx="206" cy="-296" r="2.8" fill="#c2b4ff" opacity="0.76" />
+              <circle cx="390" cy="-230" r="2.2" fill="#8daeff" opacity="0.65" />
+              <circle cx="-390" cy="230" r="2.2" fill="#8daeff" opacity="0.65" />
+            </g>
+
+            <!-- Galactic Core Corona -->
+            <circle cx="0" cy="0" r="215" fill="url(#fb-core-glow)" />
+          </g>
+
+          <!-- Blazing Galactic Core & Subtle Anamorphic Diffusion Streak -->
+          <g transform="translate(910 420)">
+            <ellipse cx="0" cy="0" rx="280" ry="7.5" fill="url(#fb-anamorphic-flare)" filter="url(#fb-blur-sm)" />
+            <circle cx="0" cy="0" r="88" fill="url(#fb-core-glow)" />
+            <circle cx="0" cy="0" r="22" fill="#ffffff" opacity="0.92" filter="url(#fb-blur-sm)" />
+          </g>
+
+          <!-- Foreground Tilted Ringed Exoplanet -->
+          <g transform="translate(270 675) rotate(-18)">
+            <!-- Back Ring Arc -->
+            <path
+              d="M -178,0 A 178,44 0 0,1 178,0"
+              fill="none"
+              stroke="url(#fb-planet-ring)"
+              stroke-width="18"
+              opacity="0.72"
+            />
+            <path
+              d="M -146,0 A 146,36 0 0,1 146,0"
+              fill="none"
+              stroke="#dbe8ff"
+              stroke-opacity="0.22"
+              stroke-width="2"
+            />
+            <!-- Planet Atmosphere Halo -->
+            <circle cx="0" cy="0" r="82" fill="#6a93ff" opacity="0.16" filter="url(#fb-blur-md)" />
+            <!-- Planet Sphere -->
+            <circle cx="0" cy="0" r="72" fill="url(#fb-planet-surface)" />
+            <!-- Subtle Rim Highlight -->
+            <path
+              d="M 16,-70 A 72,72 0 0,1 66,28"
+              fill="none"
+              stroke="#dbe9ff"
+              stroke-opacity="0.58"
+              stroke-width="2.2"
+              filter="url(#fb-blur-sm)"
+            />
+            <!-- Front Ring Arc -->
+            <path
+              d="M 178,0 A 178,44 0 0,1 -178,0"
+              fill="none"
+              stroke="url(#fb-planet-ring)"
+              stroke-width="20"
+              opacity="0.9"
+            />
+            <path
+              d="M 152,0 A 152,37 0 0,1 -152,0"
+              fill="none"
+              stroke="#f4f7ff"
+              stroke-opacity="0.34"
+              stroke-width="1.6"
+            />
+            <!-- Orbiting Moon -->
+            <circle cx="176" cy="-58" r="9.5" fill="url(#fb-planet-surface)" />
+          </g>
+
+          <!-- Delicate 4-Point Diffraction Supergiant Stars -->
+          <g stroke="#e6f0ff" stroke-linecap="round" opacity="0.82">
+            <g transform="translate(1248 214)">
+              <line x1="-11" y1="0" x2="11" y2="0" stroke-width="0.9" />
+              <line x1="0" y1="-11" x2="0" y2="11" stroke-width="0.9" />
+              <circle cx="0" cy="0" r="2.2" fill="#ffffff" stroke="none" />
+            </g>
+            <g transform="translate(468 232)">
+              <line x1="-8" y1="0" x2="8" y2="0" stroke-width="0.8" />
+              <line x1="0" y1="-8" x2="0" y2="8" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="1.8" fill="#c7dbff" stroke="none" />
+            </g>
+            <g transform="translate(1152 678)">
+              <line x1="-9" y1="0" x2="9" y2="0" stroke-width="0.8" />
+              <line x1="0" y1="-9" x2="0" y2="9" stroke-width="0.8" />
+              <circle cx="0" cy="0" r="1.9" fill="#d9cfff" stroke="none" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Compact Mobile Scroll Progress Filament -->
+    <div class="mobile-progress-track" aria-hidden="true">
+      <div id="mobile-progress-bar" class="mobile-progress-bar"></div>
+    </div>
+
+    <!-- Fixed Minimal Translucent Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand-link" href="#top" aria-label="RSS7 AI WORKS トップへ戻る">
+          <span class="brand-mark" aria-hidden="true">R7</span>
+          <span class="brand-name">RSS7 AI WORKS</span>
+        </a>
+
+        <nav class="site-nav" aria-label="メインナビゲーション">
+          <a class="nav-link" href="#services">SERVICES</a>
+          <a class="nav-link" href="#team">AI TEAM</a>
+          <a class="nav-link" href="#works">WORKS</a>
+          <a class="nav-link" href="#development">AI DEV</a>
+          <a class="nav-link" href="#process">PROCESS</a>
+          <a class="nav-link" href="https://rss7.net/about.html" target="_blank" rel="noopener noreferrer">ABOUT</a>
+          <a class="nav-link" href="https://rss7.net/blog.html" target="_blank" rel="noopener noreferrer">BLOG</a>
+          <a class="nav-link" href="https://rss7.net/cyber-security.html" target="_blank" rel="noopener noreferrer">SECURITY</a>
+        </nav>
+
+        <div class="header-utilities">
+          <button
+            id="motion-toggle"
+            class="hud-control-btn"
+            type="button"
+            aria-pressed="false"
+            aria-label="3D宇宙アニメーションの動きを停止"
+          >
+            <span class="control-dot" aria-hidden="true"></span>
+            <span class="btn-label">動きを停止</span>
+          </button>
+
+          <button
+            id="quality-toggle"
+            class="hud-control-btn hud-quality-btn"
+            type="button"
+            data-tier="high"
+            aria-label="3D描画品質を切り替え（現在: HIGH）"
+          >
+            <span class="quality-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span class="quality-value">HIGH</span>
+          </button>
+
+          <a
+            class="header-cta"
+            href="https://rss7.net/contact.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CONTACT <span aria-hidden="true">↗</span>
+          </a>
+
+          <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="メニューを開く"
+          >
+            <span class="menu-toggle-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Accessible Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" hidden>
+      <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="ナビゲーションメニュー">
+        <nav class="mobile-nav" aria-label="モバイルナビゲーション">
+          <a class="mobile-nav-link" href="#services"><span>01</span>SERVICES</a>
+          <a class="mobile-nav-link" href="#team"><span>02</span>AI TEAM</a>
+          <a class="mobile-nav-link" href="#works"><span>03</span>WORKS</a>
+          <a class="mobile-nav-link" href="#development"><span>04</span>AI DEV</a>
+          <a class="mobile-nav-link" href="#process"><span>05</span>PROCESS</a>
+          <a class="mobile-nav-link" href="https://rss7.net/about.html" target="_blank" rel="noopener noreferrer"><span>06</span>ABOUT ↗</a>
+          <a class="mobile-nav-link" href="https://rss7.net/blog.html" target="_blank" rel="noopener noreferrer"><span>07</span>BLOG ↗</a>
+          <a class="mobile-nav-link" href="https://rss7.net/cyber-security.html" target="_blank" rel="noopener noreferrer"><span>08</span>SECURITY ↗</a>
+        </nav>
+
+        <div class="mobile-drawer-controls">
+          <button
+            id="motion-toggle-mobile"
+            class="drawer-control-btn"
+            type="button"
+            aria-pressed="false"
+          >
+            <span class="control-dot" aria-hidden="true"></span>
+            <span class="btn-label">動きを停止</span>
+          </button>
+          <button
+            id="quality-toggle-mobile"
+            class="drawer-control-btn"
+            type="button"
+            data-tier="high"
+            aria-label="3D描画品質を切り替え（現在: HIGH）"
+          >
+            <span class="quality-prefix">品質</span>
+            <span class="quality-value">HIGH</span>
+          </button>
+        </div>
+
+        <div class="mobile-drawer-ctas">
+          <a
+            class="btn btn-primary"
+            href="https://rss7.net/contact.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            無料相談を始める <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="https://lin.ee/RjoCIMX"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LINEで無料相談 <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Cosmic Waypoint Navigator & Telemetry HUD -->
+    <aside class="sector-hud" aria-label="銀河セクションナビゲーション">
+      <div class="hud-telemetry" aria-live="off">
+        <span id="hud-sector-code" class="hud-code">SEC-00</span>
+        <span id="hud-sector-label" class="hud-label">遠方銀河アプローチ</span>
+        <span id="hud-distance" class="hud-distance">124,000 LY</span>
+      </div>
+
+      <div class="hud-rail-wrap">
+        <div class="hud-progress-track" aria-hidden="true">
+          <div id="hud-progress-bar" class="hud-progress-bar"></div>
+        </div>
+
+        <ul class="hud-waypoints">
+          <li>
+            <a
+              class="sector-waypoint is-active"
+              href="#top"
+              data-sector-index="0"
+              data-sector-id="top"
+              aria-current="location"
+              aria-label="SEC-00 遠方銀河アプローチへ移動"
+            >
+              <span class="waypoint-code">SEC-00</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#services"
+              data-sector-index="1"
+              data-sector-id="services"
+              aria-label="SEC-01 渦巻腕・中心核突入へ移動"
+            >
+              <span class="waypoint-code">SEC-01</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#team"
+              data-sector-index="2"
+              data-sector-id="team"
+              aria-label="SEC-02 中心星雲・協調軌道へ移動"
+            >
+              <span class="waypoint-code">SEC-02</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#works"
+              data-sector-index="3"
+              data-sector-id="works"
+              aria-label="SEC-03 惑星系フライバイへ移動"
+            >
+              <span class="waypoint-code">SEC-03</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#development"
+              data-sector-index="4"
+              data-sector-id="development"
+              aria-label="SEC-04 外縁リング・開発航路へ移動"
+            >
+              <span class="waypoint-code">SEC-04</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#process"
+              data-sector-index="5"
+              data-sector-id="process"
+              aria-label="SEC-05 軌道整列・制作航路へ移動"
+            >
+              <span class="waypoint-code">SEC-05</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="sector-waypoint"
+              href="#contact"
+              data-sector-index="6"
+              data-sector-id="contact"
+              aria-label="SEC-06 銀河全景・出発点へ移動"
+            >
+              <span class="waypoint-code">SEC-06</span>
+              <span class="waypoint-dot" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Non-intrusive Fallback Mode Notice -->
+    <div id="fallback-notice" class="fallback-notice" role="status" aria-live="polite" hidden>
+      <span class="fallback-notice-dot" aria-hidden="true"></span>
+      <span>省電力・静止宇宙モードで表示中</span>
+    </div>
+
+    <main id="main-content" class="cosmic-main">
+      <!-- SEC-00: HERO — Outer Approach -->
+      <section id="top" class="chapter chapter-hero" data-sector="0" aria-labelledby="hero-heading">
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container hero-container">
+          <div class="hero-content">
+            <p class="eyebrow">RSS7 AI WORKS — OSAKA, JAPAN</p>
+
+            <h1 id="hero-heading" class="hero-title">
+              <span>NEXT GEN</span>
+              <span>DIGITAL</span>
+              <span class="hero-title-accent">STUDIO.</span>
+            </h1>
+
+            <p class="hero-lead">AIと、人が描く宇宙規模の可能性。</p>
+            <p class="hero-description">
+              Claude・Gemini・OpenAIを案件に応じて使い分け、制作と相互レビューを実施。人が最終判断するAI×デジタル制作スタジオです。
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://rss7.net/contact.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                無料相談を始める <span aria-hidden="true">↗</span>
+              </a>
+              <a class="btn btn-secondary" href="#works">
+                制作実績を見る <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+
+          <dl class="telemetry-strip" aria-label="スタジオ概要指標">
+            <div class="telemetry-item">
+              <dt>SERVICES</dt>
+              <dd>09</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>OWNED BRANDS</dt>
+              <dd>03</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>CROSS REVIEW</dt>
+              <dd>MULTI-AI</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>ONLINE CONTACT</dt>
+              <dd>24H</dd>
+            </div>
+          </dl>
+
+          <a class="scroll-cue" href="#services" aria-label="スクロールしてサービス一覧へ進む">
+            <span class="scroll-cue-label">SCROLL TO VOYAGE</span>
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SEC-01: SERVICES — Spiral Arm & Core Entry -->
+      <section id="services" class="chapter chapter-services" data-sector="1" aria-labelledby="services-heading">
+        <div class="container">
+          <header class="chapter-header reveal">
+            <p class="sector-kicker">SEC-01 // SPIRAL CORE ENTRY — 渦巻腕・中心核突入</p>
+            <h2 id="services-heading" class="chapter-title">SERVICES</h2>
+            <p class="chapter-subtitle">
+              Web制作・アプリ開発・AI動画CM・業務自動化まで。目的に合わせて選べる9つの制作・導入サービスを展開しています。
+            </p>
+          </header>
+
+          <div class="services-grid">
+            <a
+              class="glass-card service-card reveal"
+              href="https://chat.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">01</span>
+                <span class="card-code">WEB</span>
+              </div>
+              <h3 class="card-title">チャットホームページ</h3>
+              <p class="card-desc">
+                制作はプロにおまかせ。公開後の変更・更新はチャットで伝えるだけ。管理画面やHTML操作なしで軽やかに運用できます。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>チャット更新</li>
+                <li>プロ制作</li>
+                <li>運用サポート</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/services.html#app-development"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">02</span>
+                <span class="card-code">APP</span>
+              </div>
+              <h3 class="card-title">アプリ開発</h3>
+              <p class="card-desc">
+                iOS・Android対応のスマホアプリからPWAまで開発。業務効率化ツールから顧客向けサービスまで幅広く対応します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>iOS</li>
+                <li>Android</li>
+                <li>PWA</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://bitframe.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">03</span>
+                <span class="card-code">VIDEO</span>
+              </div>
+              <h3 class="card-title">AI動画CM制作</h3>
+              <p class="card-desc">
+                AIが生成する次世代のCM動画。低コスト・短納期で4K品質の映像をお届けし、SNS広告やブランド訴求を加速します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>4K</li>
+                <li>SNS広告</li>
+                <li>3日納品</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/services.html#ai-consulting"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">04</span>
+                <span class="card-code">AI CONSULTING</span>
+              </div>
+              <h3 class="card-title">AI導入コンサル</h3>
+              <p class="card-desc">
+                業務へのAI活用を実践的に支援。ChatGPTや画像生成AIなど最新ツールの選定・導入から社内定着・研修まで伴走します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>ChatGPT</li>
+                <li>自動化</li>
+                <li>研修</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://kiseki.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">05</span>
+                <span class="card-code">FILM</span>
+              </div>
+              <h3 class="card-title">自分史・終活ビデオ</h3>
+              <p class="card-desc">
+                思い出の写真・映像とエピソードを、オリジナル楽曲付きの映像作品に。大切な人へ想いを届ける記念の一本を制作します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>遺書ビデオ</li>
+                <li>記念日</li>
+                <li>楽曲制作</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/services.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">06</span>
+                <span class="card-code">SOCIAL</span>
+              </div>
+              <h3 class="card-title">SNS運用代行</h3>
+              <p class="card-desc">
+                Instagram・LINE・TikTokの運用を代行。投稿企画から制作・分析・改善まで一括でサポートし発信力を育てます。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>Instagram</li>
+                <li>LINE</li>
+                <li>TikTok</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/services.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">07</span>
+                <span class="card-code">MUSIC</span>
+              </div>
+              <h3 class="card-title">AI楽曲制作</h3>
+              <p class="card-desc">
+                用途やブランドイメージに合わせたAI楽曲制作を支援。商用利用や配信に関わる利用条件も丁寧に確認してご案内します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>BGM</li>
+                <li>オリジナル</li>
+                <li>利用条件確認</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/services.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">08</span>
+                <span class="card-code">LINE &amp; MAIL</span>
+              </div>
+              <h3 class="card-title">LINE公式・メルマガ</h3>
+              <p class="card-desc">
+                LINE公式アカウントの開設・設定から運用設計まで。メルマガと組み合わせた再現性の高い集客・リピート導線を構築します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>LINE公式</li>
+                <li>自動返信</li>
+                <li>集客</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+
+            <a
+              class="glass-card service-card reveal"
+              href="https://rss7.net/ai-automation.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="card-meta">
+                <span class="card-num">09</span>
+                <span class="card-code">AUTOMATION</span>
+              </div>
+              <h3 class="card-title">AI自動化代行</h3>
+              <p class="card-desc">
+                定型作業や情報整理、更新・連携などの反復業務を見直し、AIと自動化ワークフローで日々の実務負荷を大きく軽減します。
+              </p>
+              <ul class="tag-list" aria-label="特徴タグ">
+                <li>業務整理</li>
+                <li>自動化</li>
+                <li>運用改善</li>
+              </ul>
+              <span class="card-arrow" aria-hidden="true">詳細を見る ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEC-02: AI TEAM — Inner Nebula Multi-AI Workflow -->
+      <section id="team" class="chapter chapter-team" data-sector="2" aria-labelledby="team-heading">
+        <div class="container">
+          <div class="editorial-split">
+            <header class="chapter-header editorial-sticky reveal">
+              <p class="sector-kicker">SEC-02 // MULTI-AI NEBULA — 中心星雲・協調軌道</p>
+              <h2 id="team-heading" class="chapter-title">AI TEAM</h2>
+              <p class="chapter-subtitle">
+                単一のAIに任せきりにしない。複数AIの相互検証と、人の最終判断を組み合わせた4段階のオービタル制作体制。
+              </p>
+            </header>
+
+            <ol class="orbital-steps">
+              <li class="glass-card orbital-step reveal">
+                <div class="step-head">
+                  <span class="card-num">01</span>
+                  <span class="card-code">HUMAN DIRECTION</span>
+                </div>
+                <h3 class="card-title">人が方針を決定</h3>
+                <p class="card-desc">
+                  目的・条件・優先順位を人が明確に決定。AIが迷わず最高品質へ進める具体的な制作方針を設計します。
+                </p>
+              </li>
+
+              <li class="glass-card orbital-step reveal">
+                <div class="step-head">
+                  <span class="card-num">02</span>
+                  <span class="card-code">AI PRODUCTION</span>
+                </div>
+                <h3 class="card-title">最適なAIで制作</h3>
+                <p class="card-desc">
+                  Claude・Gemini・OpenAIから課題に適したAIを選定し、設計・実装・表現を高速かつ緻密に構築します。
+                </p>
+              </li>
+
+              <li class="glass-card orbital-step reveal">
+                <div class="step-head">
+                  <span class="card-num">03</span>
+                  <span class="card-code">CROSS REVIEW</span>
+                </div>
+                <h3 class="card-title">別のAIが相互検証</h3>
+                <p class="card-desc">
+                  制作したAIとは別のAIが、表示崩れ・文章・コード・安全性を独立視点から相互確認します。
+                </p>
+              </li>
+
+              <li class="glass-card orbital-step reveal">
+                <div class="step-head">
+                  <span class="card-num">04</span>
+                  <span class="card-code">HUMAN APPROVAL</span>
+                </div>
+                <h3 class="card-title">人が最終承認</h3>
+                <p class="card-desc">
+                  検証結果を踏まえて人が最終判断。品質と整合性を確認できた成果物だけを納品・公開します。
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEC-03: WORKS — Planetary Flyby -->
+      <section id="works" class="chapter chapter-works" data-sector="3" aria-labelledby="works-heading">
+        <div class="container">
+          <header class="chapter-header reveal">
+            <p class="sector-kicker">SEC-03 // PLANETARY CONSTELLATION — 惑星系フライバイ</p>
+            <h2 id="works-heading" class="chapter-title">SELECTED WORKS</h2>
+            <p class="chapter-subtitle">
+              自社ブランドから教育メディア、AI開発ナレッジ、寺院リニューアルデモまで、実運用で磨き上げた制作実績。
+            </p>
+          </header>
+
+          <div class="works-grid">
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #7c8cff"
+              href="https://bitframe.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">OWNED BRAND / VIDEO</span>
+                <span class="work-domain">bitframe.rss7.net</span>
+              </div>
+              <h3 class="card-title">BitFrame</h3>
+              <p class="card-desc">
+                AIを活用した次世代CM動画制作サービス。建設・美容・自動車など幅広い業種向けにSNS広告や4K出力まで対応。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #a98cff"
+              href="https://kiseki.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">OWNED BRAND / FILM</span>
+                <span class="work-domain">kiseki.rss7.net</span>
+              </div>
+              <h3 class="card-title">映像工房 軌跡</h3>
+              <p class="card-desc">
+                思い出の写真・映像とエピソードをオリジナル楽曲付きの映像作品に。自分史・終活ビデオ・記念日の贈り物として。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #5fb8ff"
+              href="https://kansai.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">WEB SERVICE</span>
+                <span class="work-domain">kansai.rss7.net</span>
+              </div>
+              <h3 class="card-title">関西サーファーKS</h3>
+              <p class="card-desc">
+                9つのサーフポイントを対象に、波情報・ランキング・ポイントガイドをリアルタイム視点で届けるWebサービス。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #8da9ff"
+              href="https://claudecode.rss7.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">EDUCATION</span>
+                <span class="work-domain">claudecode.rss7.net</span>
+              </div>
+              <h3 class="card-title">Claude Code教室</h3>
+              <p class="card-desc">
+                Claude Codeを身近なたとえで学べる初心者向け学習サイト。AI開発・GitHub・MCPの基礎をやさしく解説。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #6f7bff"
+              href="https://oosaka0123-sudo.github.io/ai-agent/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">R&amp;D / AI AGENT</span>
+                <span class="work-domain">oosaka0123-sudo.github.io/ai-agent</span>
+              </div>
+              <h3 class="card-title">AI開発サイト</h3>
+              <p class="card-desc">
+                複数AIを使った開発の記録・構成・実践ガイドを集約。スマホ中心のAI開発や各AIモデルの役割分担を公開。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+
+            <a
+              class="glass-card work-card reveal"
+              style="--work-accent: #9db8e8"
+              href="https://rss7.net/demos/nyoganji/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="work-top">
+                <span class="card-code">WEB DESIGN DEMO</span>
+                <span class="work-domain">rss7.net/demos/nyoganji</span>
+              </div>
+              <h3 class="card-title">如願寺｜7ページ制作デモ</h3>
+              <p class="card-desc">
+                RSS7 AI Worksが制作した如願寺の7ページ構成リニューアルデモ。和の世界観と多言語展開を両立した寺院サイト。
+              </p>
+              <span class="card-arrow" aria-hidden="true">サイトを開く ↗</span>
+            </a>
+          </div>
+
+          <div class="section-footer-action reveal">
+            <a
+              class="btn btn-secondary"
+              href="https://rss7.net/works.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              制作実績を詳しく見る <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEC-04: AI DEVELOPMENT & CYBER SECURITY — Deep Astral Ring -->
+      <section id="development" class="chapter chapter-development" data-sector="4" aria-labelledby="development-heading">
+        <div class="container">
+          <header class="chapter-header reveal">
+            <p class="sector-kicker">SEC-04 // DEEP ASTRAL RING — 外縁リング・開発航路</p>
+            <h2 id="development-heading" class="chapter-title">AI DEV &amp; SECURITY</h2>
+            <p class="chapter-subtitle">
+              マルチAI開発基盤と履歴の残るGitHub運用、そして安心を支えるセキュリティ基準を公開しています。
+            </p>
+          </header>
+
+          <div class="pillars-grid">
+            <article class="glass-card pillar-card reveal">
+              <span class="card-code">01 / CORE</span>
+              <h3 class="card-title">Multi-AI Development</h3>
+              <p class="card-desc">
+                Claude・Gemini・OpenAIを用途別に使い分け、1つのAIに依存しない開発体制。実装・レビュー・検証を分担し人が最終判断します。
+              </p>
+              <ul class="tag-list" aria-label="技術要素">
+                <li>Claude</li>
+                <li>Gemini</li>
+                <li>OpenAI</li>
+              </ul>
+            </article>
+
+            <article class="glass-card pillar-card reveal">
+              <span class="card-code">02 / DELIVERY</span>
+              <h3 class="card-title">GitHub / CI Workflow</h3>
+              <p class="card-desc">
+                コード・設計・引き継ぎをGitHubで一元管理。ブランチ、PR、CI、公開確認まで変更履歴を残す信頼性の高い構成で運用しています。
+              </p>
+              <ul class="tag-list" aria-label="技術要素">
+                <li>GitHub</li>
+                <li>PR Review</li>
+                <li>CI / Deploy</li>
+              </ul>
+            </article>
+
+            <article class="glass-card pillar-card reveal">
+              <span class="card-code">03 / MCP</span>
+              <h3 class="card-title">MCP Tool Connection</h3>
+              <p class="card-desc">
+                MCPを活用しAIから開発ツールや外部機能を統合制御。Web制作・コード操作・品質検証・メディア生成まで一つの導線へ。
+              </p>
+              <ul class="tag-list" aria-label="技術要素">
+                <li>MCP</li>
+                <li>Tools</li>
+                <li>Automation</li>
+              </ul>
+            </article>
+
+            <article class="glass-card pillar-card reveal">
+              <span class="card-code">04 / QA</span>
+              <h3 class="card-title">Autonomous Web Build</h3>
+              <p class="card-desc">
+                調査→実装→動作確認→修正→再確認を自律的に反復。PC・スマホ・リンク・メニュー・横スクロールまで実機相当で検査します。
+              </p>
+              <ul class="tag-list" aria-label="技術要素">
+                <li>QA</li>
+                <li>Mobile First</li>
+                <li>Performance</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="governance-row">
+            <div class="glass-card policy-card reveal">
+              <span class="card-code">TRANSPARENCY POLICY</span>
+              <h3 class="card-title">開発体制と検証の透明性について</h3>
+              <p class="card-desc">
+                RSS7 AI Worksでは、AIを黒箱として扱うのではなく、どの工程でどのAIを活用し、どのように相互レビューと人間による最終検証を行ったかを誠実に開示します。公開前の表示・動作・リンク・安全性の確認を徹底し、長く安心して運用できる品質を保ちます。
+              </p>
+            </div>
+
+            <div class="glass-card security-callout reveal">
+              <span class="card-code">CYBER SECURITY</span>
+              <h3 class="card-title">サイバーセキュリティ対策・安全性への取り組み</h3>
+              <p class="card-desc">
+                AI活用が進む今だからこそ、Webサイトの脆弱性対策・認証管理・データ保護・運用ルール整備を重視しています。セキュリティ面のチェックやご相談にも対応しています。
+              </p>
+              <a
+                class="btn btn-secondary"
+                href="https://rss7.net/cyber-security.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                セキュリティ対策を詳しく見る <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEC-05: PROCESS — Orbital Alignment -->
+      <section id="process" class="chapter chapter-process" data-sector="5" aria-labelledby="process-heading">
+        <div class="container">
+          <header class="chapter-header reveal">
+            <p class="sector-kicker">SEC-05 // ORBITAL ALIGNMENT — 軌道整列・制作航路</p>
+            <h2 id="process-heading" class="chapter-title">PROCESS</h2>
+            <p class="chapter-subtitle">
+              はじめてのご相談から公開・継続運用まで、明快な4つの軌道ステップで伴走します。
+            </p>
+          </header>
+
+          <ol class="process-grid">
+            <li class="glass-card process-card reveal">
+              <div class="step-head">
+                <span class="card-num">01</span>
+                <span class="card-code">FREE CONSULTATION</span>
+              </div>
+              <h3 class="card-title">無料相談</h3>
+              <p class="card-desc">
+                まずは無料相談から。課題やご希望を丁寧に伺い、最適なサービスとアプローチをご提案します。
+              </p>
+            </li>
+
+            <li class="glass-card process-card reveal">
+              <div class="step-head">
+                <span class="card-num">02</span>
+                <span class="card-code">PLANNING</span>
+              </div>
+              <h3 class="card-title">プラン・お見積もり</h3>
+              <p class="card-desc">
+                ヒアリング内容をもとに具体的な構成案・スケジュール・お見積もりを提示。ご納得の上で進行します。
+              </p>
+            </li>
+
+            <li class="glass-card process-card reveal">
+              <div class="step-head">
+                <span class="card-num">03</span>
+                <span class="card-code">PRODUCTION</span>
+              </div>
+              <h3 class="card-title">制作・相互レビュー</h3>
+              <p class="card-desc">
+                複数AIと人の確認を組み合わせスピーディに制作。進捗を随時共有し、調整や修正にも柔軟に対応します。
+              </p>
+            </li>
+
+            <li class="glass-card process-card reveal">
+              <div class="step-head">
+                <span class="card-num">04</span>
+                <span class="card-code">DELIVERY &amp; SUPPORT</span>
+              </div>
+              <h3 class="card-title">納品・継続サポート</h3>
+              <p class="card-desc">
+                公開・納品後も運用・更新・改善まで長期的に伴走。ビジネスの成長に合わせてアップデートします。
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SEC-06: CONTACT — Celestial Horizon -->
+      <section id="contact" class="chapter chapter-contact" data-sector="6" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="glass-card contact-panel reveal">
+            <p class="sector-kicker">SEC-06 // CELESTIAL HORIZON — 銀河全景・出発点</p>
+            <h2 id="contact-heading" class="contact-title">LET'S BUILD SOMETHING GREAT.</h2>
+            <p class="contact-desc">
+              Webサイト制作、アプリ開発、AI動画CM、AI導入・自動化まで。構想段階でも構いません。まずは無料相談から、あなたのプロジェクトをお聞かせください。
+            </p>
+            <div class="contact-actions">
+              <a
+                class="btn btn-primary"
+                href="https://rss7.net/contact.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                無料相談を申し込む <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://lin.ee/RjoCIMX"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LINEで無料相談 <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand-link" href="#top">
+              <span class="brand-mark" aria-hidden="true">R7</span>
+              <span class="brand-name">RSS7 AI WORKS</span>
+            </a>
+            <p class="footer-tagline">
+              OSAKA, JAPAN — Claude・Gemini・OpenAIの相互検証と人の最終判断で創る、次世代AI×デジタル総合制作スタジオ。
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">SERVICES</h3>
+            <ul class="footer-links">
+              <li><a href="https://chat.rss7.net/" target="_blank" rel="noopener noreferrer">チャットホームページ ↗</a></li>
+              <li><a href="https://rss7.net/services.html#app-development" target="_blank" rel="noopener noreferrer">アプリ開発 ↗</a></li>
+              <li><a href="https://bitframe.rss7.net/" target="_blank" rel="noopener noreferrer">AI動画CM制作 ↗</a></li>
+              <li><a href="https://rss7.net/services.html#ai-consulting" target="_blank" rel="noopener noreferrer">AI導入コンサル ↗</a></li>
+              <li><a href="https://rss7.net/ai-automation.html" target="_blank" rel="noopener noreferrer">AI自動化代行 ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">OWNED BRANDS</h3>
+            <ul class="footer-links">
+              <li><a href="https://bitframe.rss7.net/" target="_blank" rel="noopener noreferrer">BitFrame ↗</a></li>
+              <li><a href="https://kiseki.rss7.net/" target="_blank" rel="noopener noreferrer">映像工房 軌跡 ↗</a></li>
+              <li><a href="https://kansai.rss7.net/" target="_blank" rel="noopener noreferrer">関西サーファーKS ↗</a></li>
+              <li><a href="https://claudecode.rss7.net/" target="_blank" rel="noopener noreferrer">Claude Code教室 ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">STUDIO</h3>
+            <ul class="footer-links">
+              <li><a href="https://rss7.net/about.html" target="_blank" rel="noopener noreferrer">ABOUT ↗</a></li>
+              <li><a href="https://rss7.net/blog.html" target="_blank" rel="noopener noreferrer">BLOG ↗</a></li>
+              <li><a href="https://rss7.net/cyber-security.html" target="_blank" rel="noopener noreferrer">SECURITY ↗</a></li>
+              <li><a href="https://rss7.net/privacy.html" target="_blank" rel="noopener noreferrer">プライバシーポリシー ↗</a></li>
+              <li><a href="https://rss7.net/" target="_blank" rel="noopener noreferrer">現行サイトへ ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 RSS7 AI Works — 3D Cosmic Design Prototype</p>
+          <a class="back-to-top" href="#top">TOP ↑</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
