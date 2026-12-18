@@ -63,3 +63,5 @@ header,#rail,footer{filter:drop-shadow(0 1px 3px #0008)}
  #audio[aria-pressed=false] svg{opacity:.65}
  #audio[aria-pressed=false]:after{position:absolute;content:"";width:24px;height:1px;transform:rotate(-47deg);background:white;box-shadow:0 1px #031127}
 }
+@media(max-height:650px){#rail button{min-height:28px}}
+@media(max-height:335px){#rail{display:none}}

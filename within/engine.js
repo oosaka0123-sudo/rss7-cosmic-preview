@@ -60,15 +60,25 @@ function use({id,u}){
  gl.uniform1i(u.field,0);gl.uniform1i(u.land,1);gl.uniform1i(u.base,2);gl.uniform1i(u.earth,3);
 }
 function quad(prog){use(prog);gl.drawArrays(gl.TRIANGLES,0,3)}
+// In the drop, shade only texels reachable by refraction, including a filter guard.
+function lensClip(){
+ if(p<=6.34||p>7.92)return;
+ const blend=ease(7,8,p),aspect=width/height;
+ const halfX=Math.min(.5,.37*Math.min(1,1/aspect)*(1-blend)+blend*.5);
+ const halfY=Math.min(.5,.37*Math.min(1,aspect)*(1-blend)+blend*.5);
+ const x=Math.max(0,Math.floor((.5-halfX)*width)-3);
+ const y=Math.max(0,Math.floor((.5-halfY)*height)-3);
+ gl.enable(gl.SCISSOR_TEST);gl.scissor(x,y,width-2*x,height-2*y);
+}
 function drawSky(destination){
- const ratio=quality===2?1:quality?.85:clamp(.75*level,.54,.88);
+ const ratio=quality===2?1:quality ? .85 : clamp(.75*level,.54,.88);
  if(ratio<1){
-  size(ratio);gas();quad(sky);
-  size(1);destination();quad(copy);
- }else{destination();quad(sky)}
+  size(ratio);gas();lensClip();quad(sky);
+  size(1);destination();lensClip();quad(copy);
+ }else{destination();lensClip();quad(sky)}
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
  use(stars);gl.bindVertexArray(vao);gl.drawArrays(gl.POINTS,0,p>=1.2&&p<4?15000:level<.75?70000:level>1.2?150000:114000);
- gl.bindVertexArray(null);gl.disable(gl.BLEND);
+ gl.bindVertexArray(null);gl.disable(gl.BLEND);gl.disable(gl.SCISSOR_TEST);
 }
 let solar,water,mist;
 function warm(){ if(!solar)solar=program(vertex,spaceWorld);else if(!water){water=program(vertex,ocean);mist=program(mistVertex,mistFrag);} }
@@ -124,6 +134,7 @@ let pos=0,active=-1,drag=null;
 function toggle(id,on){$(id).setAttribute('aria-pressed',String(on))}
 function autoplay(on){auto=on;toggle('#auto',auto);if(auto)pause(false)}
 function pause(on){
+ if(on){target=pos;velocity=0;speed=0}
  paused=on;toggle('#pause',on);
  $('#pause').ariaLabel=$('#pause').title=on?'再開':'一時停止';
  if(audioCtx)mixAudio();
@@ -211,7 +222,7 @@ let audioCtx,volume,low,bed,enabled=false;
 function mixAudio(){
  const now=audioCtx.currentTime;
  const sea=ease(3.45,4.87,p)*(1-ease(6,7,p));
- volume.gain.setTargetAtTime(enabled&&!paused&&!document.hidden?.17:0,now,.16);
+ volume.gain.setTargetAtTime(enabled&&!paused&&!document.hidden ? .17 : 0,now,.16);
  low.frequency.setTargetAtTime(280+sea*1090,now,.32);
  bed.gain.setTargetAtTime(.06+.34*sea,now,.35);
 }
@@ -251,14 +262,14 @@ function frame(now){
  if(paused&&!dirty&&(auto||Math.abs(target-pos)<.0002))return;
  if(!paused){
   time+=dt;
-  if(auto)target+=dt*(p>4.52&&p<5.52?.055:.085);
+  if(auto)target+=dt*(p>4.52&&p<5.52 ? .055 : .085);
   adapt(elapsed);
  }
  // Critically damped motion. Wrap coordinates without resetting the clock.
  const delta=target-pos,omega=auto?6:8;
  const k=(velocity-omega*delta)*dt,fall=Math.exp(-omega*dt);
  velocity=(velocity-omega*k)*fall;
- if(!paused||!auto)pos=target-(delta-k)*fall;
+ pos=target-(delta-k)*fall;
  if(Math.abs(target-pos)<.00005&&Math.abs(velocity)<.001){pos=target;velocity=0}
  speed=Math.abs(velocity);p=mod(pos);
  let follow=1-Math.exp(-dt*4.4);lx+=(dx-lx)*follow;ly+=(dy-ly)*follow;

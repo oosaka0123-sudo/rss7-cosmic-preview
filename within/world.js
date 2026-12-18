@@ -188,7 +188,7 @@ vec3 sea(vec3 eye,vec3 r){
 }
 // Intersect a curling sheet in cross section. Radius, opening and lip vary down the wave.
 vec3 barrel(vec3 c,vec3 r,vec3 eye){
- float reach=S(4.57,5.035,p)*(1.-S(5.22,5.67,p));
+ float reach=S(4.57,5.035,p)*(1.-S(5.34,5.67,p));
  if(reach<=0.)return c;
  vec2 ctr=vec2(mix(-3.6,.19,reach),1.22+.08*sin(t));
  vec2 o=eye.xy-ctr;
@@ -206,8 +206,18 @@ vec3 barrel(vec3 c,vec3 r,vec3 eye){
  vec2 radial=normalize(hit.xy-ctr);
  float theta=atan(radial.y,-radial.x);
  float rip=fb(vec3(hit*vec3(2.,4.,2.4)+vec3(.0,-clockSea,0.)));
- float edge=.94+1.72*reach-.25*(1.-S(.45,.98,ar))+.39*S(5.085,5.34,p)+.18*sin(hit.z*1.8-t)+.31*(rip-.5);
+ float edge=.94+1.72*reach-.25*(1.-S(.45,.98,ar))+.53*S(5.085,5.34,p)+.18*sin(hit.z*1.8-t)+.31*(rip-.5);
  float cut=edge-theta;
+ // As the lip pitches out, the near side falls in a ragged curtain.
+ float breaking=S(5.08,5.36,p)*(1.-S(5.4,5.61,p));
+ if(breaking>0.&&r.x>.0){
+  vec3 line=eye+r*(1.13/max(.11,r.x));
+  float shreds=fb(line*vec3(.7,1.2,5.)+vec3(t,t*2.,0.));
+  float lipY=1.52-1.66*breaking+.65*(shreds-.5);
+  float drop=S(lipY-.25,lipY+.28,line.y)*(1.-S(1.14,1.72,line.y));
+  float curtain=drop*S(.0,.42,breaking)*(1.-S(3.,11.,line.z-eye.z));
+  c=mix(c,mix(vec3(.008,.38,.39),vec3(1.32,1.91,2.),S(.31,.68,shreds)),curtain);
+ }
  if(theta< -1.57||theta>edge+.18||radial.x>.0&&radial.y<.0)return c;
  vec3 st=vec3(theta*3.8-clockSea*1.8,hit.z*3.3,clockSea*.38);
  float streak=fb(st*vec3(.58,3.8,1.)+rip*.88);
@@ -268,7 +278,7 @@ vec3 underwater(vec3 r,vec3 eye){
  if(r.y<-.035){
   vec2 floorPos=eye.xz-r.xz*(2.8-down)/r.y;
   float l=caustic(floorPos)+.48*caustic(floorPos*1.3);
-  vec3 rock=vec3(.025,.33,.37)*(.54+fb(vec3(floorPos,.4))+l);
+  vec3 rock=vec3(.025,.38,.43)*(.54+fb(vec3(floorPos,.4))+1.75*l);
   c=mix(c,rock,S(.035,.55,-r.y));
  }
  // Bubbles rise at different rates and bend the light at their edge.
@@ -278,7 +288,7 @@ vec3 underwater(vec3 r,vec3 eye){
   vec2 id=floor(u);
   float h=rnd(id+fi);
   vec2 off=fract(u)-.24-.52*vec2(h,rnd(id+42.));
-  float radius=.013+.105*pow(h,8.);
+  float radius=.016+.117*pow(h,8.);
   float b=length(off)/radius;
   if(b<1.&&h>.46)c+=vec3(.55,.88,1.)*(.53*pow(b,6.)+.94*exp(-12.*length(off/radius-vec2(-.3,.53))));
  }
@@ -336,9 +346,9 @@ void main(){
  float id=float(gl_VertexID);
  vec3 seed=vec3(rnd(vec2(id,1.)),rnd(vec2(id,2.)),rnd(vec2(id,3.)));
  float age=fract(seed.x+t*(.58+.43*seed.z)+p*3.);
- float reach=S(4.57,5.035,p)*(1.-S(5.22,5.67,p));
+ float reach=S(4.57,5.035,p)*(1.-S(5.34,5.67,p));
  float z=.42+10.*seed.y;
- float lip=.94+1.72*reach-.25*(1.-S(.45,.98,ar))+.39*S(5.085,5.34,p)+.18*sin((z+t*1.36+p*17.)*1.8-t);
+ float lip=.94+1.72*reach-.25*(1.-S(.45,.98,ar))+.53*S(5.085,5.34,p)+.18*sin((z+t*1.36+p*17.)*1.8-t);
  vec2 pos=vec2(mix(-3.6,.19,reach),1.22+.08*sin(t))+1.18*vec2(-cos(lip),sin(lip));
  pos+=vec2(.56+seed.z*.48,seed.z*1.64-2.5*age)*age;
  pos-=vec2(.08*sin(t*.43)+look.x*.15,.49+24.*(1.-S(3.68,4.73,p))+.034*cos(t));
